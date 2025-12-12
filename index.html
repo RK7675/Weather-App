@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="snow fog thunder"> 
+<!-- You can remove snow / fog / thunder manually -->
+
+    <!-- Animated Background -->
+    <div class="background"></div>
+
+    <!-- Special Effects -->
+    <div class="snow-container"></div>
+    <div class="fog-layer"></div>
+    <div class="thunder-flash"></div>
+
+     <div class="floating-icon icon1">☁️</div>
+    <div class="floating-icon icon2">🌤️</div>
+    <div class="floating-icon icon3">🌧️</div>
+    <!-- UI -->
+    <div class="container">
+        <h1>Weather Forecast</h1>
+
+        <label for="main">Enter the City</label>
+        <input type="text" id="main" placeholder="e.g. Delhi">
+
+        <button onclick="getdata()">Submit</button>
+        <div id="wheather"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
